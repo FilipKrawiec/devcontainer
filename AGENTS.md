@@ -42,8 +42,8 @@ Project source code lives exclusively inside the persistent Docker named volume 
 
 ## SDLC Orchestration & Dev CLI
 
-This repository owns and hosts the **SDLC Plugin** (`plugins/sdlc`: `init-project` and the review personas) and the Kotlin Clikt CLI (`dev`). The delivery workflow skills (`milestone`, `spec`, `refine`, `plan`, `tdd`, `review`, `deliver`, `release`, `health`, `improve`, `explore`, `pair`) live in the `filipkrawiec-workflow` package of FilipKrawiec/skills.
-- Deliver issues through the workflow CLI's `drive` (see the `deliver` skill); `dev issuetracker` reads the same board columns.
+This repository owns and hosts the **SDLC Plugin** (`plugins/sdlc`: `init-project` and the review personas) and the Kotlin Clikt CLI (`dev`). The delivery workflow skills (`spec`, `build`, `tdd`, `ship`, `improve`) live in the `workflow` plugin of the `skills` marketplace (FilipKrawiec/skills), and the `just loop` recipe there runs Build.
+- Deliver issues with `build` (or `just loop <epic>`); `dev issuetracker` reads the same board columns.
 
 ## Agent Expectations
 
